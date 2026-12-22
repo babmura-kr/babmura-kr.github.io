@@ -279,6 +279,8 @@
         text-decoration: none; font-size: 14.5px; font-weight: 900;
       }
       .buy-list { display: grid; gap: 10px; padding: 16px; }
+      .buy-list[hidden] { display: none !important; }
+      .video-toggle { display:block; margin-top:10px; font-size:13px; font-weight:900; color:var(--red); }
       @media (min-width: 760px) { .buy-list { grid-template-columns: 1fr 1fr; } }
       .buy {
         display: flex; align-items: center; gap: 13px;
@@ -571,13 +573,13 @@
           return '<article class="video-card" data-no="' + esc(v.no||'') + '" data-title="' + esc(v.title) + '"><div class="video-head" role="button" tabindex="0" aria-expanded="false" style="cursor:pointer">' +
             '<span class="video-kicker">' + esc(kicker) + "</span>" +
             "<h3>" + esc(v.title) + "</h3>" +
-            "<p>" + esc(v.desc) + "</p>" + watch + "</div>" +
+            "<p>" + esc(v.desc) + "</p>" + watch + '<span class="video-toggle">재료 눌러서 펼쳐 보기 ▾</span></div>' +
             '<div class="buy-list" hidden>' + buys + "</div></article>";
         }).join("");
         document.getElementById("video-note").textContent = SITE.videoNote || "";
         document.querySelectorAll(".video-card").forEach(function(card){
           var head=card.querySelector(".video-head"), list=card.querySelector(".buy-list");
-          function toggle(force){ var open=force!==undefined?force:list.hidden; list.hidden=!open; head.setAttribute("aria-expanded",open?"true":"false"); }
+          function toggle(force){ var open=force!==undefined?force:list.hidden; list.hidden=!open; head.setAttribute("aria-expanded",open?"true":"false"); var t=head.querySelector(".video-toggle"); if(t)t.textContent=open?"재료 접기 ▴":"재료 눌러서 펼쳐 보기 ▾"; }
           card._toggle=toggle;
           head.addEventListener("click",function(e){ if(e.target.closest("a"))return; toggle(); });
         });
@@ -587,7 +589,7 @@
           document.querySelectorAll(".video-card").forEach(function(card){
             var match=!q || card.getAttribute("data-no")===q || card.getAttribute("data-title").indexOf(vs.value.trim())!==-1;
             card.style.display=match?"":"none";
-            if(q && match) card._toggle(true);
+            if(q && match) card._toggle(true); else if(!q) card._toggle(false);
           });
         });
 
