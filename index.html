@@ -250,6 +250,17 @@
         color: var(--ink-soft); font-size: 14.5px; line-height: 1.65; font-weight: 500;
       }
       .empty.show { display: block; }
+      .cat-list { display: grid; gap: 12px; margin-top: 16px; }
+      .cat-card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: 0 6px 18px rgba(112,62,20,.08); }
+      .cat-head { width: 100%; min-height: 64px; display: flex; align-items: center; gap: 12px; padding: 15px 17px; background: var(--card-2); border: 0; text-align: left; color: var(--ink); cursor: pointer; }
+      .cat-emoji { font-size: 28px; }
+      .cat-title { flex: 1; font-family: "Jua", sans-serif; font-size: 22px; }
+      .cat-title small { display: block; font-family: "Noto Sans KR", sans-serif; font-size: 12.5px; font-weight: 700; color: var(--ink-soft); }
+      .cat-arrow { color: var(--red); font-weight: 900; transition: transform .25s ease; }
+      .cat-card.open .cat-arrow { transform: rotate(180deg); }
+      .cat-body { display: none; padding: 0 14px 14px; }
+      .cat-card.open .cat-body { display: block; }
+      .cat-body .grid { margin-top: 14px; }
       .empty b { color: var(--ink); }
 
       /* ---------- per-video real links ---------- */
@@ -441,20 +452,13 @@
           <p class="disclosure"><b>쿠팡파트너스 고지</b> · 이 페이지의 상품 링크는 쿠팡파트너스 활동의 일환으로, 링크를 통해 구매하시면 일정액의 수수료를 제공받습니다. 가격과 재고는 구매 시점의 쿠팡 표기가 기준이에요.</p>
 
           <div class="filter-bar">
-            <div class="tabs" role="group" aria-label="카테고리 고르기">
-              <button class="tab" type="button" data-filter="전체" aria-pressed="true">전체</button>
-              <button class="tab" type="button" data-filter="재료" aria-pressed="false">재료</button>
-              <button class="tab" type="button" data-filter="요리도구" aria-pressed="false">요리도구</button>
-              <button class="tab" type="button" data-filter="주방식기" aria-pressed="false">주방식기</button>
-              <button class="tab" type="button" data-filter="상비템" aria-pressed="false">상비템</button>
-            </div>
             <div class="search-row">
               <input class="search" id="search" type="search" placeholder="찾는 재료·도구 검색 (예: 뚝배기, 된장)" aria-label="재료와 도구 검색" />
               <span class="count" id="count" aria-live="polite"></span>
             </div>
           </div>
 
-          <div class="grid" id="grid"></div>
+          <div class="cat-list" id="cat-list"></div>
           <p class="empty" id="empty"><b>어이구, 그건 아직 없네.</b><br />검색어를 바꿔 보거나, 다른 카테고리를 눌러 봐요. 필요한 건 할미가 찾아서 채워둘게요.</p>
           <p class="lede" style="margin-top:16px">링크가 올라오면 이 자리에서 바로 살 수 있어요. 그때까지는 <b>쇼츠에서 쓰는 법</b>부터 구경하고, 살 목록을 미리 골라 두세요.</p>
         </section>
@@ -588,45 +592,64 @@
         });
 
 
-        /* ---------- 재료·도구·식기 모음 ---------- */
-        var grid = document.getElementById("grid");
+        /* ---------- 재료·도구·식기 모음 (카테고리 접이식) ---------- */
+        var catList = document.getElementById("cat-list");
         var empty = document.getElementById("empty");
         var count = document.getElementById("count");
         var search = document.getElementById("search");
-        var tabs = document.querySelectorAll(".tab");
-        var filter = "전체";
+        var CATS = [
+          { name: "재료", emoji: "🥬" },
+          { name: "요리도구", emoji: "🍳" },
+          { name: "주방식기", emoji: "🍽️" },
+          { name: "상비템", emoji: "🧺" }
+        ];
+        var openCats = {};
+
+        function itemCard(it) {
+          var slot = it.link
+            ? '<a class="slot" href="' + esc(it.link) + '" target="_blank" rel="noopener sponsored">쿠팡 최저가 보러 가기 →</a>'
+            : '<div class="slot"><span class="dot"></span>쿠팡 최저가 링크 준비 중</div>';
+          var badge = it.badge ? '<span class="item-badge">' + esc(it.badge) + "</span>" : "";
+          return '<article class="item" data-cat="' + esc(it.cat) + '">' +
+            '<div class="item-top">' + badge +
+              '<span class="item-initial" aria-hidden="true">' + esc(it.emoji || it.name.charAt(0)) + "</span>" +
+              '<div><span class="item-cat">' + esc(it.cat) + " · 최저가</span><h3>" + esc(it.name) + "</h3></div>" +
+            "</div>" +
+            '<div class="item-body"><p>' + esc(it.tip) + "</p>" + slot + "</div>" +
+          "</article>";
+        }
 
         function render() {
           var q = search.value.trim();
-          var shown = ITEMS.filter(function (it) {
-            var inCat = filter === "전체" || it.cat === filter;
-            var inQ = !q || (it.name + " " + it.cat + " " + it.tip).indexOf(q) !== -1;
-            return inCat && inQ;
-          });
-          grid.innerHTML = shown.map(function (it) {
-            var slot = it.link
-              ? '<a class="slot" href="' + esc(it.link) + '" target="_blank" rel="noopener sponsored">쿠팡 최저가 보러 가기 →</a>'
-              : '<div class="slot"><span class="dot"></span>쿠팡 최저가 링크 준비 중</div>';
-            var badge = it.badge ? '<span class="item-badge">' + esc(it.badge) + "</span>" : "";
-            return '<article class="item" data-cat="' + esc(it.cat) + '">' +
-              '<div class="item-top">' + badge +
-                '<span class="item-initial" aria-hidden="true">' + esc(it.emoji || it.name.charAt(0)) + "</span>" +
-                '<div><span class="item-cat">' + esc(it.cat) + " · 최저가</span><h3>" + esc(it.name) + "</h3></div>" +
-              "</div>" +
-              '<div class="item-body"><p>' + esc(it.tip) + "</p>" + slot + "</div>" +
+          var total = 0;
+          catList.innerHTML = CATS.map(function (cat) {
+            var shown = ITEMS.filter(function (it) {
+              return it.cat === cat.name && (!q || (it.name + " " + it.cat + " " + it.tip).indexOf(q) !== -1);
+            });
+            total += shown.length;
+            if (!shown.length) return "";
+            var open = q ? true : !!openCats[cat.name];
+            return '<article class="cat-card' + (open ? " open" : "") + '" data-cat="' + esc(cat.name) + '">' +
+              '<button class="cat-head" type="button" aria-expanded="' + (open ? "true" : "false") + '">' +
+                '<span class="cat-emoji" aria-hidden="true">' + cat.emoji + "</span>" +
+                '<span class="cat-title">' + esc(cat.name) + "<small>" + shown.length + "개 · 눌러서 펼쳐 봐요</small></span>" +
+                '<span class="cat-arrow" aria-hidden="true">▾</span>' +
+              "</button>" +
+              '<div class="cat-body"><div class="grid">' + shown.map(itemCard).join("") + "</div></div>" +
             "</article>";
           }).join("");
-          empty.classList.toggle("show", shown.length === 0);
-          count.textContent = shown.length + "개";
-        }
-
-        tabs.forEach(function (tab) {
-          tab.addEventListener("click", function () {
-            filter = tab.getAttribute("data-filter");
-            tabs.forEach(function (t) { t.setAttribute("aria-pressed", t === tab ? "true" : "false"); });
-            render();
+          empty.classList.toggle("show", total === 0);
+          count.textContent = total + "개";
+          catList.querySelectorAll(".cat-card").forEach(function (card) {
+            card.querySelector(".cat-head").addEventListener("click", function () {
+              var name = card.getAttribute("data-cat");
+              var willOpen = !card.classList.contains("open");
+              openCats[name] = willOpen;
+              card.classList.toggle("open", willOpen);
+              card.querySelector(".cat-head").setAttribute("aria-expanded", willOpen ? "true" : "false");
+            });
           });
-        });
+        }
         search.addEventListener("input", render);
         render();
 
