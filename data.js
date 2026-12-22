@@ -1,122 +1,423 @@
-/* ============================================================
-   밥무라 링크모음 — 내용(데이터) 파일
-   ------------------------------------------------------------
-   디자인(index.html)은 그대로 두고, 이 파일만 고치면 페이지가
-   바뀝니다. 고친 뒤 GitHub에 올리면 1~2분 안에 반영돼요.
-
-   1) 새 영상 + 쿠팡 링크 추가  →  BABMURA.videos 맨 위(또는 맨 아래)에
-      { ... } 한 덩어리를 복사해서 채워 넣으세요.
-      items 안의 상품마다 link(쿠팡파트너스 링크)를 넣으면 됩니다.
-   2) 재료·도구 목록에 링크 달기 →  BABMURA.items 의 해당 항목에
-      link: "https://link.coupang.com/a/...."  한 줄만 추가하세요.
-      link가 없으면 자동으로 "쿠팡 최저가 링크 준비 중"으로 보여요.
-   3) 오늘의 궁금증 추가/수정   →  BABMURA.faqs 를 고치세요.
-   ------------------------------------------------------------
-   문장 안에 큰따옴표(")를 쓸 때는 \" 처럼 쉼표 앞에 역슬래시를 붙이거나
-   '작은따옴표'로 감싸 주세요. 쉼표(,)를 빼먹으면 페이지가 안 보여요. */
-
 window.BABMURA = {
-  /* 사이트 공통 */
-  site: {
-    handle: "@할미밥상쇼츠",
-    youtube: "https://www.youtube.com/@할미밥상쇼츠",
-    videoNote: "새 영상이 올라오면 이 아래에 영상별로 한 칸씩 늘려서, 그 영상 재료 최저가 링크를 바로 걸어둘게요."
+  "site": {
+    "handle": "@할미밥상쇼츠",
+    "youtube": "https://www.youtube.com/@할미밥상쇼츠",
+    "videoNote": "검색창에 영상 번호를 치면 그 영상 재료가 바로 펼쳐져요."
   },
-
-  /* ---------- 영상별 최저가 링크 (맨 위가 가장 최신 영상) ---------- */
-  videos: [
+  "videos": [
     {
-      title: "돼지고기 김치찌개",
-      desc: "얘야, 이 찌개 재료는 비싸게 사지 마라. 할미가 찾아둔 최저가로 골라 담아가렴.",
-      youtube: "https://www.youtube.com/shorts/_yEBmJf-fUA",
-      /* kicker 를 비우면 "첫 번째 영상 · 재료 7개 최저가 링크" 처럼 자동으로 채워져요. */
-      kicker: "",
-      items: [
-        { initial: "묵", name: "묵은지 천년의반찬 2kg", price: "19,900원", link: "https://link.coupang.com/a/jFn9v2JADQ" },
-        { initial: "묵", name: "묵은지 온김치 3kg", price: "19,800원", link: "https://link.coupang.com/a/jFoaYTpLwa" },
-        { initial: "돼", name: "대두식품 김치찌개용 돼지고기 500g", price: "9,980원", link: "https://link.coupang.com/a/jFocaP59hs" },
-        { initial: "참", name: "청정원 참치액 500g", price: "7,500원", link: "https://link.coupang.com/a/jFocZPM10u" },
-        { initial: "고", name: "청정원 고춧가루 200g", price: "9,980원", link: "https://link.coupang.com/a/jFodBBzI6K" },
-        { initial: "설", name: "백설 설탕 1kg", price: "2,300원", link: "https://link.coupang.com/a/jFoefuVEAu" },
-        { initial: "진", name: "양조샘 진간장 1.8L", price: "5,980원", link: "https://link.coupang.com/a/jFoe1zRQWG" }
+      "no": 2,
+      "title": "동지 팥죽",
+      "desc": "동지엔 팥죽 한 그릇이지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
+      "youtube": "https://www.youtube.com/shorts/-MY0wTRF9HQ",
+      "kicker": "2번 영상 · 재료 4개 최저가 링크",
+      "items": [
+        {
+          "emoji": "🫘",
+          "name": "해들원 페루 적두 1kg",
+          "price": "5,700원",
+          "link": "https://link.coupang.com/a/jFYbQ4nW6C"
+        },
+        {
+          "emoji": "🍚",
+          "name": "해표 사조 찹쌀가루 350g",
+          "price": "3,630원",
+          "link": "https://link.coupang.com/a/jFYcZs3age"
+        },
+        {
+          "emoji": "🧂",
+          "name": "백설 맛소금 250g",
+          "price": "510원",
+          "link": "https://link.coupang.com/a/jFYjMPDNYG"
+        },
+        {
+          "emoji": "🍬",
+          "name": "백설 하얀설탕 400g",
+          "price": "1,750원",
+          "link": "https://link.coupang.com/a/jFYivY4enk"
+        }
+      ]
+    },
+    {
+      "no": 1,
+      "title": "돼지고기 김치찌개",
+      "desc": "얘야, 이 찌개 재료는 비싸게 사지 마라. 할미가 찾아둔 최저가로 골라 담아가렴.",
+      "youtube": "https://www.youtube.com/shorts/_yEBmJf-fUA",
+      "kicker": "1번 영상 · 재료 7개 최저가 링크",
+      "items": [
+        {
+          "emoji": "🥬",
+          "name": "묵은지 천년의반찬 2kg",
+          "price": "19,900원",
+          "link": "https://link.coupang.com/a/jFn9v2JADQ"
+        },
+        {
+          "emoji": "🥬",
+          "name": "묵은지 온김치 3kg",
+          "price": "19,800원",
+          "link": "https://link.coupang.com/a/jFoaYTpLwa"
+        },
+        {
+          "emoji": "🥩",
+          "name": "대두식품 김치찌개용 돼지고기 500g",
+          "price": "9,980원",
+          "link": "https://link.coupang.com/a/jFocaP59hs"
+        },
+        {
+          "emoji": "🐟",
+          "name": "청정원 참치액 500g",
+          "price": "7,500원",
+          "link": "https://link.coupang.com/a/jFocZPM10u"
+        },
+        {
+          "emoji": "🌶️",
+          "name": "청정원 고춧가루 200g",
+          "price": "9,980원",
+          "link": "https://link.coupang.com/a/jFodBBzI6K"
+        },
+        {
+          "emoji": "🍬",
+          "name": "백설 설탕 1kg",
+          "price": "2,300원",
+          "link": "https://link.coupang.com/a/jFoefuVEAu"
+        },
+        {
+          "emoji": "🍶",
+          "name": "양조샘 진간장 1.8L",
+          "price": "5,980원",
+          "link": "https://link.coupang.com/a/jFoe1zRQWG"
+        }
       ]
     }
   ],
-
-  /* ---------- 재료·도구·식기 모음 (38개) ---------- */
-  items: [
-          /* 재료 */
-          { cat: "재료", name: "묵은지 · 김치", badge: "영상 속 그거", tip: "찌개 맛의 반은 김치예요. 푹 익은 걸로 싸게 골라 두면 든든해요." },
-          { cat: "재료", name: "된장", badge: "할미추천", tip: "구수한 된장 하나면 찌개도, 쌈장도, 무침도 다 돼요." },
-          { cat: "재료", name: "고추장", badge: "", tip: "떡볶이부터 비빔밥까지. 떨어지기 전에 미리 담아 두세요." },
-          { cat: "재료", name: "진간장", badge: "", tip: "조림이랑 볶음의 기본. 큰 병으로 사면 훨씬 싸게 먹혀요." },
-          { cat: "재료", name: "참기름", badge: "할미추천", tip: "마지막 한 방울이 맛을 바꿔요. 고소한 걸로 골라둘게요." },
-          { cat: "재료", name: "계란 한 판", badge: "자취필수", tip: "계란말이, 볶음밥, 국까지. 한 판으로 사야 싸요, 싸." },
-          { cat: "재료", name: "쌀", badge: "자취필수", tip: "밥이 맛있으면 반찬이 적어도 돼요. 무거운 쌀은 배송으로 편하게." },
-          { cat: "재료", name: "대파 · 다진마늘", badge: "", tip: "한국 음식의 시작. 손질된 걸로 사면 시간도 아껴요." },
-          { cat: "재료", name: "두부", badge: "", tip: "찌개에도, 부침에도. 저렴하고 든든한 단백질이에요." },
-          { cat: "재료", name: "고춧가루", badge: "", tip: "색도 맛도 여기서 나와요. 김장철 아니어도 미리 챙겨 두세요." },
-          { cat: "재료", name: "소금 · 설탕", badge: "상비템", tip: "없으면 아무것도 못 해요. 떨어지기 전에 채워 두는 게 살림이에요." },
-          { cat: "재료", name: "식용유", badge: "", tip: "볶고 부치는 데 매일 써요. 큰 통이 단가가 싸요." },
-
-          /* 요리도구 */
-          { cat: "요리도구", name: "나무주걱", badge: "영상 속 그거", tip: "볶을 때 긁히지 않고 양념이 잘 배는 그 주걱. 할미 부엌의 단짝이에요." },
-          { cat: "요리도구", name: "채반", badge: "", tip: "나물 무칠 때 물기 빼는 게 반이에요. 채소 씻고 건지는 그 채반이에요." },
-          { cat: "요리도구", name: "절구", badge: "할미추천", tip: "마늘은 다지는 것보다 찧어야 향이 살아요. 양념 맛이 깊어져요." },
-          { cat: "요리도구", name: "식칼", badge: "자취필수", tip: "무딘 칼이 제일 위험해요. 잘 드는 칼 하나로 요리 속도가 달라져요." },
-          { cat: "요리도구", name: "도마", badge: "자취필수", tip: "칼이랑 한 세트예요. 위생적으로 쓰기 좋은 걸로 골라둘게요." },
-          { cat: "요리도구", name: "프라이팬", badge: "영상 속 그거", tip: "계란말이가 찢어진다면 팬부터 의심해 봐요. 코팅 좋은 걸로 싸게." },
-          { cat: "요리도구", name: "냄비", badge: "", tip: "찌개, 국, 라면까지. 자취방에 하나는 꼭 있어야 해요." },
-          { cat: "요리도구", name: "국자 · 뒤집개", badge: "", tip: "없으면 숟가락으로 퍼야 해요. 세트로 사면 더 싸요." },
-          { cat: "요리도구", name: "집게 · 주방가위", badge: "", tip: "고기 굽고, 김 자르고, 파 썰고. 손이 자주 가는 도구예요." },
-          { cat: "요리도구", name: "계량스푼 · 계량컵", badge: "", tip: "비법은 비율이에요. 눈대중 전에 계량부터 익히면 실패가 줄어요." },
-          { cat: "요리도구", name: "믹싱볼", badge: "", tip: "무치고, 비비고, 계란 풀고. 큰 볼 하나면 설거지도 줄어요." },
-          { cat: "요리도구", name: "감자칼 · 강판", badge: "", tip: "껍질 벗기기, 무 갈기. 작지만 없으면 답답한 도구들이에요." },
-
-          /* 주방식기 */
-          { cat: "주방식기", name: "뚝배기", badge: "영상 속 그거", tip: "찌개 맛이 달라지는 이유, 그릇 때문일지도 몰라요. 끝까지 뜨끈하게." },
-          { cat: "주방식기", name: "밥그릇 · 국그릇", badge: "자취필수", tip: "밥상이 밥상다워져요. 세트로 사면 훨씬 싸게 장만해요." },
-          { cat: "주방식기", name: "접시 세트", badge: "", tip: "반찬 담는 접시 몇 개면 상차림이 확 살아나요." },
-          { cat: "주방식기", name: "수저 세트", badge: "자취필수", tip: "숟가락 젓가락, 손님 올 때 부족하면 민망해요. 여유 있게." },
-          { cat: "주방식기", name: "반찬통 · 밀폐용기", badge: "할미추천", tip: "남은 반찬, 손질한 재료 보관의 기본. 냉장고가 정리돼요." },
-          { cat: "주방식기", name: "머그컵", badge: "", tip: "물도, 차도, 계란찜도. 자취방 만능 컵이에요." },
-          { cat: "주방식기", name: "쟁반", badge: "", tip: "밥상 한 번에 나르기. 할미네 밥상의 숨은 공신이에요." },
-          { cat: "주방식기", name: "김치통", badge: "", tip: "김치 냄새 새지 않게, 오래 맛있게. 냉장고 필수템이에요." },
-
-          /* 상비템 */
-          { cat: "상비템", name: "키친타월", badge: "상비템", tip: "기름 닦고, 물기 빼고. 묶음으로 사야 싸요, 싸." },
-          { cat: "상비템", name: "수세미 · 주방세제", badge: "상비템", tip: "설거지의 기본. 떨어지면 그날 요리도 멈춰요." },
-          { cat: "상비템", name: "지퍼백", badge: "", tip: "재료 소분해서 얼려 두면 버리는 게 확 줄어요. 그게 절약이에요." },
-          { cat: "상비템", name: "랩 · 호일", badge: "", tip: "남은 음식 덮고, 생선 굽고. 서랍에 늘 있어야 해요." },
-          { cat: "상비템", name: "일회용 장갑", badge: "", tip: "김치 무칠 때, 양념 버무릴 때. 손맛은 지키고 손은 깨끗하게." },
-          { cat: "상비템", name: "행주 · 고무장갑", badge: "", tip: "부엌 마무리는 행주예요. 깨끗한 부엌이 맛있는 밥을 만들어요." }
+  "items": [
+    {
+      "cat": "요리도구",
+      "name": "뚝배기",
+      "emoji": "🍲",
+      "badge": "",
+      "tip": "해피정 진뚝배기 해장기A 3호 13.5cm · 4,100원",
+      "link": "https://link.coupang.com/a/jFYom9pag0"
+    },
+    {
+      "cat": "요리도구",
+      "name": "냄비",
+      "emoji": "🍲",
+      "badge": "",
+      "tip": "남선 보글보글 편수 황냄비 20cm · 7,020원",
+      "link": "https://link.coupang.com/a/jFYpshxqw0"
+    },
+    {
+      "cat": "요리도구",
+      "name": "프라이팬",
+      "emoji": "🍳",
+      "badge": "",
+      "tip": "지구알미늄 업소용 마블코팅 프라이팬 18cm · 5,800원",
+      "link": "https://link.coupang.com/a/jFYqsJU2to"
+    },
+    {
+      "cat": "요리도구",
+      "name": "도마",
+      "emoji": "🪵",
+      "badge": "",
+      "tip": "키친플라워 모노 시트 도마 그린 중 · 4,250원",
+      "link": "https://link.coupang.com/a/jFYYhneun6"
+    },
+    {
+      "cat": "요리도구",
+      "name": "국자",
+      "emoji": "🥄",
+      "badge": "",
+      "tip": "해피콜 비바 페스타 실리콘 국자 샌드옐로우 · 4,020원",
+      "link": "https://link.coupang.com/a/jFY2gLj820"
+    },
+    {
+      "cat": "요리도구",
+      "name": "뒤집개",
+      "emoji": "🍳",
+      "badge": "",
+      "tip": "퓨어미즈키 실리콘 대형 와이드 뒤집개 아이보리 · 4,690원",
+      "link": "https://link.coupang.com/a/jFY5p6dFxk"
+    },
+    {
+      "cat": "요리도구",
+      "name": "채반",
+      "emoji": "🥣",
+      "badge": "",
+      "tip": "발룬피니 연마제 없는 스텐 타공 양손 채반 23cm · 4,990원",
+      "link": "https://link.coupang.com/a/jFY6GSxgbI"
+    },
+    {
+      "cat": "요리도구",
+      "name": "절구",
+      "emoji": "🥣",
+      "badge": "",
+      "tip": "국산 절구 플라스틱 마늘다지기 나무 방망이 세트 · 3,420원",
+      "link": "https://link.coupang.com/a/jFY8olJDlk"
+    },
+    {
+      "cat": "요리도구",
+      "name": "나무주걱",
+      "emoji": "🥄",
+      "badge": "",
+      "tip": "편백주걱 소 · 4,000원",
+      "link": "https://link.coupang.com/a/jFY9Fu7z08"
+    },
+    {
+      "cat": "요리도구",
+      "name": "집게",
+      "emoji": "🍴",
+      "badge": "",
+      "tip": "아뻬티 스텐 악어집게 중 23cm · 1,800원",
+      "link": "https://link.coupang.com/a/jFZaSMvPNY"
+    },
+    {
+      "cat": "상비템",
+      "name": "키친타월",
+      "emoji": "🧻",
+      "badge": "",
+      "tip": "브론디 알뜰 천연펄프 키친타올 130매 4개 · 3,690원",
+      "link": "https://link.coupang.com/a/jFZozeVzuC"
+    },
+    {
+      "cat": "상비템",
+      "name": "위생장갑",
+      "emoji": "🧤",
+      "badge": "",
+      "tip": "코멧 플러스 위생용 장갑 200개 · 3,700원",
+      "link": "https://link.coupang.com/a/jFZpLKwCfQ"
+    },
+    {
+      "cat": "상비템",
+      "name": "지퍼백",
+      "emoji": "🛍️",
+      "badge": "",
+      "tip": "지퍼락 그립앤실 지퍼백 냉장용 중 20개입 · 2,400원",
+      "link": "https://link.coupang.com/a/jFZq55KYAC"
+    },
+    {
+      "cat": "상비템",
+      "name": "랩",
+      "emoji": "🎞️",
+      "badge": "",
+      "tip": "뿌리또 뜯어쓰는 톡톡랩 120p 42m · 2,790원",
+      "link": "https://link.coupang.com/a/jFZsm5Btca"
+    },
+    {
+      "cat": "상비템",
+      "name": "호일",
+      "emoji": "✨",
+      "badge": "",
+      "tip": "레이놀즈 알루미늄 쿠킹호일 30cm x 8m · 3,410원",
+      "link": "https://link.coupang.com/a/jFZtw8lmO4"
+    },
+    {
+      "cat": "상비템",
+      "name": "수세미",
+      "emoji": "🧽",
+      "badge": "",
+      "tip": "코멧 소프트 터치 수세미 그레이 2개입 · 3,420원",
+      "link": "https://link.coupang.com/a/jFZuONe57c"
+    },
+    {
+      "cat": "주방식기",
+      "name": "밥그릇",
+      "emoji": "🍚",
+      "badge": "",
+      "tip": "굿다이닝 매트 둥근볼 G-0411 블랙 · 1,500원",
+      "link": "https://link.coupang.com/a/jFZd75WNoq"
+    },
+    {
+      "cat": "주방식기",
+      "name": "국그릇",
+      "emoji": "🍲",
+      "badge": "",
+      "tip": "굿다이닝 매트 둥근볼 G-0411 블랙 · 1,500원",
+      "link": "https://link.coupang.com/a/jFZfjSIE6S"
+    },
+    {
+      "cat": "주방식기",
+      "name": "접시",
+      "emoji": "🍽️",
+      "badge": "",
+      "tip": "발룬피니 스텐 원형 플레이트 접시 실버 2개 · 4,440원",
+      "link": "https://link.coupang.com/a/jFZgzu58Sq"
+    },
+    {
+      "cat": "주방식기",
+      "name": "수저세트",
+      "emoji": "🥄",
+      "badge": "",
+      "tip": "코멧 국산 스테인레스 성인 수저세트 2세트 · 4,990원",
+      "link": "https://link.coupang.com/a/jFZhKFlIzs"
+    },
+    {
+      "cat": "주방식기",
+      "name": "머그컵",
+      "emoji": "☕",
+      "badge": "",
+      "tip": "라이프란스 베이직 투톤 무광 머그컵 360ml 네이비 · 3,050원",
+      "link": "https://link.coupang.com/a/jFZi3StsXs"
+    },
+    {
+      "cat": "주방식기",
+      "name": "반찬통",
+      "emoji": "🍱",
+      "badge": "",
+      "tip": "생활미소 사출 다회용 밀폐사각용기 300ml 5개 · 3,500원",
+      "link": "https://link.coupang.com/a/jFZkhaO7jg"
+    },
+    {
+      "cat": "주방식기",
+      "name": "쟁반",
+      "emoji": "🍽️",
+      "badge": "",
+      "tip": "리빙선데이 모던 트레이 핑크 · 2,500원",
+      "link": "https://link.coupang.com/a/jFZlDDevIG"
+    },
+    {
+      "cat": "주방식기",
+      "name": "물컵",
+      "emoji": "🥛",
+      "badge": "",
+      "tip": "리빙메이트 플라스틱 팔각 물컵 270ml 흑색 5개 · 4,790원",
+      "link": "https://link.coupang.com/a/jFZm4hB7im"
+    },
+    {
+      "cat": "재료",
+      "name": "쌀",
+      "emoji": "🍚",
+      "badge": "",
+      "tip": "더담은 국내산 여왕의 만찬 우리미 수라쌀 미소진품 백미 2kg · 7,980원",
+      "link": "https://link.coupang.com/a/jFYaGh7DuC"
+    },
+    {
+      "cat": "재료",
+      "name": "팥",
+      "emoji": "🫘",
+      "badge": "",
+      "tip": "해들원 페루 적두 1kg · 5,700원",
+      "link": "https://link.coupang.com/a/jFYbQ4nW6C"
+    },
+    {
+      "cat": "재료",
+      "name": "찹쌀가루",
+      "emoji": "🍚",
+      "badge": "",
+      "tip": "해표 사조 찹쌀가루 350g · 3,630원",
+      "link": "https://link.coupang.com/a/jFYcZs3age"
+    },
+    {
+      "cat": "재료",
+      "name": "김치",
+      "emoji": "🥬",
+      "badge": "",
+      "tip": "인우에프앤씨 더맛나 썰은 배추김치 1kg · 4,060원",
+      "link": "https://link.coupang.com/a/jFYea54Pgy"
+    },
+    {
+      "cat": "재료",
+      "name": "고춧가루",
+      "emoji": "🌶️",
+      "badge": "",
+      "tip": "햇님마을 국산 고춧가루 보통매운맛 50g · 4,980원",
+      "link": "https://link.coupang.com/a/jFYfhUHwbY"
+    },
+    {
+      "cat": "재료",
+      "name": "참치액",
+      "emoji": "🐟",
+      "badge": "",
+      "tip": "동원 참치액 진 500g · 3,690원",
+      "link": "https://link.coupang.com/a/jFYgdL5RxA"
+    },
+    {
+      "cat": "재료",
+      "name": "진간장",
+      "emoji": "🍶",
+      "badge": "",
+      "tip": "햇살담은 두번 달여 더 진한 진간장 200ml · 1,960원",
+      "link": "https://link.coupang.com/a/jFYhkBkRAO"
+    },
+    {
+      "cat": "재료",
+      "name": "설탕",
+      "emoji": "🍬",
+      "badge": "",
+      "tip": "백설 하얀설탕 400g · 1,750원",
+      "link": "https://link.coupang.com/a/jFYivY4enk"
+    },
+    {
+      "cat": "재료",
+      "name": "소금",
+      "emoji": "🧂",
+      "badge": "",
+      "tip": "백설 맛소금 250g · 510원",
+      "link": "https://link.coupang.com/a/jFYjMPDNYG"
+    },
+    {
+      "cat": "재료",
+      "name": "식용유",
+      "emoji": "🫗",
+      "badge": "",
+      "tip": "해표 카놀라유 500ml · 2,480원",
+      "link": "https://link.coupang.com/a/jFYkYkpEHI"
+    },
+    {
+      "cat": "재료",
+      "name": "다진마늘",
+      "emoji": "🧄",
+      "badge": "",
+      "tip": "다진 마늘 큐브 냉동 150g · 3,200원",
+      "link": "https://link.coupang.com/a/jFYl10ZjPM"
+    },
+    {
+      "cat": "재료",
+      "name": "대파",
+      "emoji": "🌿",
+      "badge": "",
+      "tip": "손질 대파 80g · 990원",
+      "link": "https://link.coupang.com/a/jFYnub0f4S"
+    },
+    {
+      "cat": "요리도구",
+      "name": "식칼",
+      "emoji": "🔪",
+      "badge": "",
+      "tip": "링크 준비 중이에요."
+    },
+    {
+      "cat": "요리도구",
+      "name": "주방가위",
+      "emoji": "✂️",
+      "badge": "",
+      "tip": "링크 준비 중이에요."
+    }
   ],
-
-  /* ---------- 오늘의 궁금증 (아코디언) ---------- */
-  faqs: [
+  "faqs": [
     {
-      title: "김치찌개, 왜 할머니 것만 깊은 맛이 날까?",
-      sub: "같은 김치인데 우리 집만 밍밍하다면",
-      body: "힌트 하나 줄게. 물 붓기 전에 <b>김치를 먼저 볶는 순서</b>, 그리고 마지막에 넣는 <b>그 한 숟가락</b>이 맛을 확 바꿔요. 재료는 위 모음에서 싸게 골라 두고, 비법은 영상에서 확인해 봐요.",
-      link: ""
+      "title": "김치찌개, 왜 할머니 것만 깊은 맛이 날까?",
+      "sub": "같은 김치인데 우리 집만 밍밍하다면",
+      "body": "힌트 하나 줄게. 물 붓기 전에 <b>김치를 먼저 볶는 순서</b>, 그리고 마지막에 넣는 <b>그 한 숟가락</b>이 맛을 확 바꿔요. 재료는 위 모음에서 싸게 골라 두고, 비법은 영상에서 확인해 봐요.",
+      "link": ""
     },
     {
-      title: "계란말이, 자꾸 찢어지는 진짜 이유",
-      sub: "불 세기 문제가 아니었어요",
-      body: "찢어지는 건 손재주 탓이 아니에요. <b>계란물을 붓는 타이밍</b> 하나만 바꾸면 도톰하게 말려요. 프라이팬이 낡았다면 위 요리도구 모음도 같이 봐요.",
-      link: ""
+      "title": "계란말이, 자꾸 찢어지는 진짜 이유",
+      "sub": "불 세기 문제가 아니었어요",
+      "body": "찢어지는 건 손재주 탓이 아니에요. <b>계란물을 붓는 타이밍</b> 하나만 바꾸면 도톰하게 말려요. 프라이팬이 낡았다면 위 요리도구 모음도 같이 봐요.",
+      "link": ""
     },
     {
-      title: "된장찌개 텁텁함, 한 번에 잡는 법",
-      sub: "된장을 언제 푸느냐가 전부예요",
-      body: "된장은 <b>오래 끓일수록 텁텁</b>해져요. 재료가 익는 순서에 맞춰 푸는 때가 따로 있답니다. 구수함만 남기는 그 순간, 영상에서 봐요.",
-      link: ""
+      "title": "된장찌개 텁텁함, 한 번에 잡는 법",
+      "sub": "된장을 언제 푸느냐가 전부예요",
+      "body": "된장은 <b>오래 끓일수록 텁텁</b>해져요. 재료가 익는 순서에 맞춰 푸는 때가 따로 있답니다. 구수함만 남기는 그 순간, 영상에서 봐요.",
+      "link": ""
     },
     {
-      title: "냉장고 찬밥, 갓 지은 밥처럼 살리는 법",
-      sub: "전자레인지에 그냥 돌리면 안 돼요",
-      body: "찬밥에 <b>물 한 숟가락</b>의 마법이 있어요. 어디에, 어떻게 뿌리느냐에 따라 윤기가 돌아와요. 자취생들, 이건 꼭 봐야 해요.",
-      link: ""
+      "title": "냉장고 찬밥, 갓 지은 밥처럼 살리는 법",
+      "sub": "전자레인지에 그냥 돌리면 안 돼요",
+      "body": "찬밥에 <b>물 한 숟가락</b>의 마법이 있어요. 어디에, 어떻게 뿌리느냐에 따라 윤기가 돌아와요. 자취생들, 이건 꼭 봐야 해요.",
+      "link": ""
     }
   ]
 };
