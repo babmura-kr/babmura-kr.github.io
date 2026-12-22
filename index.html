@@ -427,10 +427,10 @@
         <section id="videos" aria-labelledby="videos-title">
           <h2 id="videos-title">영상별 최저가 모음</h2>
           <p class="lede">영상에서 본 그 재료, <b>여기서 눌러서 바로</b> 들어가세요. 댓글에 링크를 늘어놓지 않고, <b>이 모음페이지 하나</b>에 영상별로 정리해 둘게요.</p>
-          <p class="disclosure"><b>쿠팡파트너스 고지</b> · 이 페이지의 상품 링크는 쿠팡파트너스 활동의 일환으로, 링크를 통해 구매하시면 일정액의 수수료를 제공받습니다. 아래 가격은 2026년 12월 22일 확인 기준이며, 가격과 재고는 구매 시점의 쿠팡 표기가 기준이에요.</p>
+          <p class="disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 아래 가격은 2026년 12월 22일 확인 기준이며, 가격과 재고는 구매 시점의 쿠팡 표기가 기준이에요.</p>
 
           <!-- 영상별 카드는 data.js 의 BABMURA.videos 에서 자동으로 그려집니다. -->
-          <div id="video-list"></div>
+          <div style="position:sticky;top:8px;z-index:5;margin:12px 0"><input id="video-search" type="search" inputmode="numeric" placeholder="영상 번호 검색 (예: 2 또는 2번)" style="width:100%;padding:14px 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:16px"></div><div id="video-list"></div>
           <p class="video-note" id="video-note" style="padding: 14px 4px 0;"></p>
         </section>
 
@@ -552,7 +552,7 @@
             var go = link === "#"
               ? '<span class="slot"><span class="dot"></span>쿠팡 최저가 링크 준비 중</span>'
               : '<span class="buy-go">쿠팡 최저가<br />보러 가기 →</span>';
-            var inner = '<span class="buy-initial" aria-hidden="true">' + esc(it.initial || (it.name || "").charAt(0)) + "</span>" +
+            var inner = '<span class="buy-initial" aria-hidden="true">' + esc(it.emoji || it.initial || (it.name || "").charAt(0)) + "</span>" +
               '<span class="buy-main"><span class="buy-name">' + esc(it.name) + '</span><span class="buy-price">' +
               (it.price ? "<b>" + esc(it.price) + "</b> · 확인 가격" : "가격 확인") + "</span></span>" + go;
             return link === "#"
@@ -564,13 +564,29 @@
           var watch = v.youtube
             ? '<a class="video-watch" href="' + esc(url(v.youtube)) + '" target="_blank" rel="noopener">▶ 이 영상 다시 보기</a>'
             : "";
-          return '<article class="video-card"><div class="video-head">' +
+          return '<article class="video-card" data-no="' + esc(v.no||'') + '" data-title="' + esc(v.title) + '"><div class="video-head" role="button" tabindex="0" aria-expanded="false" style="cursor:pointer">' +
             '<span class="video-kicker">' + esc(kicker) + "</span>" +
             "<h3>" + esc(v.title) + "</h3>" +
             "<p>" + esc(v.desc) + "</p>" + watch + "</div>" +
-            '<div class="buy-list">' + buys + "</div></article>";
+            '<div class="buy-list" hidden>' + buys + "</div></article>";
         }).join("");
         document.getElementById("video-note").textContent = SITE.videoNote || "";
+        document.querySelectorAll(".video-card").forEach(function(card){
+          var head=card.querySelector(".video-head"), list=card.querySelector(".buy-list");
+          function toggle(force){ var open=force!==undefined?force:list.hidden; list.hidden=!open; head.setAttribute("aria-expanded",open?"true":"false"); }
+          card._toggle=toggle;
+          head.addEventListener("click",function(e){ if(e.target.closest("a"))return; toggle(); });
+        });
+        var vs=document.getElementById("video-search");
+        vs.addEventListener("input",function(){
+          var q=vs.value.trim().replace(/번|#/g,"");
+          document.querySelectorAll(".video-card").forEach(function(card){
+            var match=!q || card.getAttribute("data-no")===q || card.getAttribute("data-title").indexOf(vs.value.trim())!==-1;
+            card.style.display=match?"":"none";
+            if(q && match) card._toggle(true);
+          });
+        });
+
 
         /* ---------- 재료·도구·식기 모음 ---------- */
         var grid = document.getElementById("grid");
@@ -594,7 +610,7 @@
             var badge = it.badge ? '<span class="item-badge">' + esc(it.badge) + "</span>" : "";
             return '<article class="item" data-cat="' + esc(it.cat) + '">' +
               '<div class="item-top">' + badge +
-                '<span class="item-initial" aria-hidden="true">' + esc(it.name.charAt(0)) + "</span>" +
+                '<span class="item-initial" aria-hidden="true">' + esc(it.emoji || it.name.charAt(0)) + "</span>" +
                 '<div><span class="item-cat">' + esc(it.cat) + " · 최저가</span><h3>" + esc(it.name) + "</h3></div>" +
               "</div>" +
               '<div class="item-body"><p>' + esc(it.tip) + "</p>" + slot + "</div>" +
