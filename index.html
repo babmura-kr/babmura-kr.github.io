@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>밥무라 최저가 링크모음</title>
+    <meta name="description" content="할머니가 찾아주는 재료·요리도구·주방식기 최저가 링크 모음. 너네들이 무슨 돈이 있어, 싸게 사 싸게!" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="밥무라 최저가 링크모음" />
+    <meta property="og:description" content="할머니가 찾아주는 재료·요리도구·주방식기 최저가 링크 모음. 너네들이 무슨 돈이 있어, 싸게 사 싸게!" />
+    <meta property="og:url" content="https://babmura-kr.github.io/" />
+    <meta property="og:image" content="https://babmura-kr.github.io/assets/halmi-table.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://babmura-kr.github.io/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fff7e8;
+        --bg-dot: #f4e0ba;
+        --card: #fffdf7;
+        --card-2: #fff1d6;
+        --ink: #37231a;
+        --ink-soft: #7a5c4b;
+        --line: #ecd9b8;
+        --red: #b5341f;
+        --red-deep: #932713;
+        --mustard: #e3a72f;
+        --mustard-soft: #fbe3ae;
+        --green: #4c6e3c;
+        --green-soft: #e6efd9;
+        --shadow: 0 14px 34px rgba(112, 62, 20, 0.14);
+        --bar: rgba(255, 247, 232, 0.94);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #221511;
+          --bg-dot: #332016;
+          --card: #2f2018;
+          --card-2: #3a281c;
+          --ink: #f8ecd8;
+          --ink-soft: #d3b696;
+          --line: #513a28;
+          --red: #d84a2e;
+          --red-deep: #b5341f;
+          --mustard: #eda93c;
+          --mustard-soft: #5a4020;
+          --green: #9dbb84;
+          --green-soft: #33402a;
+          --shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
+          --bar: rgba(34, 21, 17, 0.94);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0;
+        font-family: "Noto Sans KR", system-ui, sans-serif;
+        color: var(--ink);
+        background: radial-gradient(var(--bg-dot) 1.6px, transparent 1.7px) 0 0 / 26px 26px, var(--bg);
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      button, a { -webkit-tap-highlight-color: transparent; }
+      button { font: inherit; cursor: pointer; }
+      a { color: inherit; }
+      img { display: block; max-width: 100%; }
+
+      .wrap { max-width: 620px; margin: 0 auto; padding: 16px 16px 44px; }
+      @media (min-width: 980px) {
+        .wrap { max-width: 1080px; padding-top: 30px; }
+      }
+
+      /* ---------- hero : food is the main ---------- */
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+      }
+      .hero-food { position: relative; }
+      .hero-food img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+      @media (max-width: 520px) { .hero-food img { aspect-ratio: 4 / 3; } }
+      .hero-food::after {
+        content: ""; position: absolute; inset: auto 0 0 0; height: 46%;
+        background: linear-gradient(to top, rgba(43, 20, 10, 0.55), transparent);
+      }
+      .hero-badge {
+        position: absolute; z-index: 1; left: 16px; top: 14px;
+        max-width: calc(100% - 32px);
+        background: var(--mustard); color: #3a2205;
+        font-weight: 900; font-size: 13.5px;
+        padding: 7px 13px; border-radius: 99px;
+        box-shadow: 0 6px 16px rgba(43, 20, 10, 0.35);
+      }
+      .hero-body { padding: 0 22px 24px; text-align: center; }
+      /* only the avatar overlaps the food photo; the channel name and
+         handle sit fully on the card background below the image */
+      .avatar-row {
+        display: flex; align-items: flex-start; justify-content: center; gap: 12px;
+        margin-top: -42px; position: relative; z-index: 2;
+      }
+      .avatar-row > div { padding-top: 54px; text-align: left; }
+      .avatar {
+        width: 88px; height: 88px; border-radius: 50%;
+        object-fit: cover; object-position: 50% 18%;
+        border: 4px solid var(--mustard);
+        box-shadow: 0 10px 24px rgba(112, 62, 20, 0.3);
+        background: #fdf3df;
+      }
+      h1 {
+        font-family: "Jua", sans-serif; font-weight: 400;
+        font-size: 44px; line-height: 1.08; margin: 0 0 4px; text-align: left;
+      }
+      .handle-row { display: flex; align-items: center; gap: 8px; }
+      .handle { color: var(--red); font-weight: 900; font-size: 15px; }
+      .copy-btn {
+        min-height: 34px; padding: 4px 11px;
+        border: 1.5px solid var(--line); border-radius: 99px;
+        background: var(--card-2); color: var(--ink-soft);
+        font-size: 12px; font-weight: 700;
+      }
+      .copy-btn:active { transform: scale(0.96); }
+      .slogan {
+        font-family: "Jua", sans-serif; font-size: 27px; line-height: 1.35;
+        margin: 20px auto 0; max-width: 440px;
+      }
+      .slogan b { color: var(--red); font-weight: 400; }
+      .hero-sub {
+        margin: 10px auto 0; max-width: 470px;
+        font-size: 15.5px; line-height: 1.65; font-weight: 500; color: var(--ink-soft);
+      }
+      .hero-sub b { color: var(--ink); }
+      .cta-row { display: grid; grid-template-columns: 1.15fr 1fr; gap: 10px; margin-top: 20px; }
+      @media (max-width: 460px) { .cta-row { grid-template-columns: 1fr; } }
+      .cta-main, .cta-sub {
+        display: flex; align-items: center; justify-content: center; gap: 9px;
+        min-height: 58px; padding: 13px 16px; border-radius: 18px;
+        text-decoration: none; font-size: 16.5px; font-weight: 900;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .cta-main { background: var(--red); color: #fff8ec; box-shadow: 0 10px 22px rgba(181, 52, 31, 0.35); }
+      .cta-main:hover { background: var(--red-deep); }
+      .cta-sub { background: var(--card); color: var(--ink); border: 2px solid var(--mustard); }
+      .cta-main:active, .cta-sub:active { transform: scale(0.98); }
+      .hero-points {
+        display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; margin-top: 16px;
+      }
+      .hero-points span {
+        font-size: 12.5px; font-weight: 700; color: var(--green);
+        border: 1.5px solid var(--green); border-radius: 99px; padding: 4px 11px;
+      }
+
+      /* ---------- sections ---------- */
+      .col { display: grid; gap: 30px; margin-top: 30px; }
+      section > h2 { font-family: "Jua", sans-serif; font-weight: 400; font-size: 28px; margin: 0 2px 4px; }
+      section > .lede { margin: 0 2px 14px; color: var(--ink-soft); font-size: 14.5px; line-height: 1.6; font-weight: 500; }
+      section > .lede b { color: var(--red); }
+
+      .disclosure {
+        margin: 0 0 14px; padding: 12px 15px;
+        background: var(--card-2); border: 1px solid var(--line);
+        border-radius: 14px; font-size: 12.5px; line-height: 1.6; color: var(--ink-soft); font-weight: 500;
+      }
+      .disclosure b { color: var(--ink); }
+
+      /* ---------- filter bar ---------- */
+      .filter-bar {
+        position: sticky; top: 0; z-index: 5;
+        margin: 0 -16px; padding: 12px 16px 10px;
+        background: var(--bar); backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--line);
+      }
+      .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+      .tab {
+        min-height: 44px; padding: 9px 16px; border-radius: 99px;
+        border: 2px solid var(--line); background: var(--card);
+        color: var(--ink-soft); font-size: 15px; font-weight: 900;
+      }
+      .tab[aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #fff8ec; }
+      .tab:active { transform: scale(0.97); }
+      .search-row { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+      .search {
+        flex: 1; min-width: 0; min-height: 48px;
+        padding: 11px 16px; border-radius: 14px;
+        border: 2px solid var(--line); background: var(--card);
+        color: var(--ink); font: inherit; font-size: 15px; font-weight: 500;
+      }
+      .search::placeholder { color: var(--ink-soft); }
+      .search:focus { outline: 2px solid var(--mustard); outline-offset: 1px; }
+      .count { flex: none; font-size: 13px; font-weight: 900; color: var(--ink-soft); }
+
+      /* ---------- product grid ---------- */
+      .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+      @media (min-width: 760px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+      @media (min-width: 980px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+      @media (max-width: 360px) { .grid { grid-template-columns: 1fr; } }
+      .item {
+        background: var(--card); border: 1px solid var(--line);
+        border-radius: 20px; overflow: hidden;
+        box-shadow: 0 6px 18px rgba(112, 62, 20, 0.08);
+        display: flex; flex-direction: column;
+      }
+      .item-top {
+        position: relative; padding: 18px 16px 14px;
+        display: flex; align-items: center; gap: 12px;
+      }
+      .item[data-cat="재료"] .item-top { background: var(--green-soft); }
+      .item[data-cat="요리도구"] .item-top { background: var(--mustard-soft); }
+      .item[data-cat="주방식기"] .item-top { background: #f6ddd2; }
+      .item[data-cat="상비템"] .item-top { background: var(--card-2); }
+      @media (prefers-color-scheme: dark) {
+        .item[data-cat="주방식기"] .item-top { background: #4a2c22; }
+      }
+      .item-initial {
+        flex: none; width: 52px; height: 52px; border-radius: 16px;
+        display: grid; place-items: center;
+        background: var(--card); color: var(--red-deep);
+        font-family: "Jua", sans-serif; font-size: 24px;
+        box-shadow: 0 4px 12px rgba(112, 62, 20, 0.14);
+      }
+      @media (prefers-color-scheme: dark) { .item-initial { color: var(--mustard); } }
+      .item-cat { font-size: 11.5px; font-weight: 900; color: var(--ink-soft); letter-spacing: 0.02em; }
+      .item h3 { margin: 2px 0 0; font-size: 16.5px; font-weight: 900; line-height: 1.35; }
+      .item-badge {
+        position: absolute; top: 10px; right: 10px;
+        background: var(--red); color: #fff8ec;
+        font-size: 11px; font-weight: 900; padding: 4px 9px; border-radius: 99px;
+      }
+      .item-body { padding: 13px 16px 16px; display: flex; flex-direction: column; flex: 1; }
+      .item p { margin: 0; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); font-weight: 500; flex: 1; }
+      .slot {
+        margin-top: 13px; min-height: 46px;
+        display: flex; align-items: center; justify-content: center; gap: 7px;
+        border-radius: 12px; border: 2px dashed var(--mustard);
+        background: var(--card-2); color: var(--ink-soft);
+        font-size: 13.5px; font-weight: 900; text-align: center; padding: 8px 10px;
+      }
+      .slot .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--mustard); animation: pulse 1.8s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .slot .dot { animation: none; } }
+      .empty {
+        display: none; margin-top: 16px; padding: 26px 18px; text-align: center;
+        background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+        color: var(--ink-soft); font-size: 14.5px; line-height: 1.65; font-weight: 500;
+      }
+      .empty.show { display: block; }
+      .empty b { color: var(--ink); }
+
+      /* ---------- per-video real links ---------- */
+      .video-card {
+        background: var(--card); border: 2px solid var(--mustard);
+        border-radius: 24px; overflow: hidden; box-shadow: var(--shadow);
+      }
+      .video-head { padding: 20px 20px 16px; background: var(--card-2); }
+      .video-kicker { font-size: 12.5px; font-weight: 900; color: var(--red); }
+      .video-head h3 { font-family: "Jua", sans-serif; font-weight: 400; font-size: 30px; margin: 4px 0 6px; line-height: 1.2; }
+      .video-head p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ink-soft); font-weight: 500; }
+      .video-watch {
+        display: inline-flex; align-items: center; gap: 7px; margin-top: 12px;
+        min-height: 44px; padding: 9px 16px; border-radius: 99px;
+        background: var(--card); border: 2px solid var(--red); color: var(--red);
+        text-decoration: none; font-size: 14.5px; font-weight: 900;
+      }
+      .buy-list { display: grid; gap: 10px; padding: 16px; }
+      @media (min-width: 760px) { .buy-list { grid-template-columns: 1fr 1fr; } }
+      .buy {
+        display: flex; align-items: center; gap: 13px;
+        min-height: 76px; padding: 14px 16px; border-radius: 18px;
+        background: var(--card); border: 1.5px solid var(--line);
+        text-decoration: none; box-shadow: 0 5px 14px rgba(112, 62, 20, 0.07);
+        transition: transform 0.15s ease, border-color 0.15s ease;
+      }
+      .buy:hover { border-color: var(--mustard); }
+      .buy:active { transform: scale(0.985); }
+      .buy-initial {
+        flex: none; width: 50px; height: 50px; border-radius: 15px;
+        display: grid; place-items: center;
+        background: var(--green-soft); color: var(--red-deep);
+        font-family: "Jua", sans-serif; font-size: 23px;
+      }
+      @media (prefers-color-scheme: dark) { .buy-initial { color: var(--mustard); } }
+      .buy-main { flex: 1; min-width: 0; }
+      .buy-name { display: block; font-size: 16px; font-weight: 900; line-height: 1.35; }
+      .buy-price { display: block; margin-top: 3px; font-size: 14px; font-weight: 700; color: var(--ink-soft); }
+      .buy-price b { color: var(--red); font-size: 17px; font-weight: 900; }
+      .buy-go {
+        flex: none; padding: 10px 13px; border-radius: 12px;
+        background: var(--red); color: #fff8ec;
+        font-size: 13.5px; font-weight: 900; text-align: center; line-height: 1.3;
+      }
+      @media (max-width: 420px) { .buy-go { padding: 9px 10px; font-size: 12.5px; } }
+      .video-note { padding: 0 20px 18px; margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--ink-soft); font-weight: 500; }
+
+      /* ---------- how it works ---------- */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
+      @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+      .step {
+        background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+        padding: 18px 17px; box-shadow: 0 6px 18px rgba(112, 62, 20, 0.08);
+      }
+      .step-num {
+        width: 38px; height: 38px; border-radius: 50%;
+        display: grid; place-items: center;
+        background: var(--mustard-soft); color: var(--red-deep);
+        font-family: "Jua", sans-serif; font-size: 18px; margin-bottom: 10px;
+      }
+      @media (prefers-color-scheme: dark) { .step-num { color: var(--mustard); } }
+      .step h3 { margin: 0 0 5px; font-size: 16px; font-weight: 900; }
+      .step p { margin: 0; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); font-weight: 500; }
+
+      /* ---------- curiosity ---------- */
+      .q-list { display: grid; gap: 11px; }
+      .q-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+        overflow: hidden; box-shadow: 0 6px 18px rgba(112, 62, 20, 0.08);
+      }
+      .q-head {
+        width: 100%; min-height: 64px;
+        display: flex; align-items: center; gap: 13px;
+        padding: 15px 17px; background: none; border: 0; text-align: left; color: var(--ink);
+      }
+      .q-num {
+        flex: none; width: 38px; height: 38px; border-radius: 50%;
+        display: grid; place-items: center;
+        background: var(--mustard-soft); color: var(--red-deep);
+        font-family: "Jua", sans-serif; font-size: 18px;
+      }
+      @media (prefers-color-scheme: dark) { .q-num { color: var(--mustard); } }
+      .q-title { flex: 1; font-size: 16.5px; font-weight: 900; line-height: 1.4; }
+      .q-title small { display: block; font-size: 13px; font-weight: 500; color: var(--ink-soft); margin-top: 2px; }
+      .q-arrow { flex: none; color: var(--red); font-weight: 900; font-size: 15px; transition: transform 0.25s ease; }
+      .q-card.open .q-arrow { transform: rotate(180deg); }
+      .q-body { display: none; padding: 0 17px 17px 68px; }
+      .q-card.open .q-body { display: block; }
+      .q-body p { margin: 0 0 12px; font-size: 14.5px; line-height: 1.65; color: var(--ink-soft); font-weight: 500; }
+      .q-body p b { color: var(--ink); }
+      .q-link {
+        display: inline-flex; align-items: center; gap: 7px;
+        min-height: 44px; padding: 9px 16px;
+        background: var(--red); color: #fff8ec;
+        border-radius: 99px; text-decoration: none; font-size: 14.5px; font-weight: 900;
+      }
+      .q-link:active { transform: scale(0.97); }
+
+      /* ---------- profile download ---------- */
+      .profile-card {
+        background: var(--card); border: 1px solid var(--line);
+        border-radius: 24px; padding: 20px; box-shadow: 0 6px 18px rgba(112, 62, 20, 0.08);
+        display: flex; gap: 18px; align-items: center;
+      }
+      .profile-card .shot { flex: none; text-align: center; }
+      .profile-card .shot img.main {
+        width: 104px; height: 104px; border-radius: 22px; object-fit: cover; object-position: 50% 15%;
+        border: 3px solid var(--mustard);
+      }
+      .tiny-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 10px; }
+      .tiny-row img { border-radius: 50%; object-fit: cover; object-position: 50% 18%; border: 2px solid var(--mustard); }
+      .profile-card .txt { flex: 1; min-width: 0; }
+      .profile-card h3 { margin: 0 0 5px; font-family: "Jua", sans-serif; font-weight: 400; font-size: 21px; }
+      .profile-card p { margin: 0 0 14px; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); font-weight: 500; }
+      .dl-btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        min-height: 50px; padding: 11px 20px;
+        background: var(--green); color: #f4fbef;
+        border-radius: 14px; text-decoration: none; font-weight: 900; font-size: 15px;
+      }
+      @media (prefers-color-scheme: dark) { .dl-btn { color: #1d2b14; } }
+      .dl-btn:active { transform: scale(0.97); }
+      @media (max-width: 460px) {
+        .profile-card { flex-direction: column; text-align: center; }
+        .profile-card p { max-width: 320px; }
+      }
+
+      footer {
+        margin-top: 32px; text-align: center;
+        color: var(--ink-soft); font-size: 12.5px; line-height: 1.75; font-weight: 500;
+      }
+      footer .foot-name { font-family: "Jua", sans-serif; font-size: 19px; color: var(--ink); }
+      footer a { color: var(--red); font-weight: 900; text-decoration: none; display: inline-block; padding: 6px 4px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <!-- ===== hero : food main, halmi small ===== -->
+      <header class="hero">
+        <div class="hero-food">
+          <img src="assets/halmi-table.webp" alt="뚝배기 찌개와 김치, 계란말이 등 반찬이 가득한 할머니네 밥상 일러스트" />
+          <span class="hero-badge">재료 · 도구 · 식기 최저가 모음</span>
+        </div>
+        <div class="hero-body">
+          <div class="avatar-row">
+            <img class="avatar" src="assets/halmi-profile.webp" alt="뚝배기를 들고 웃고 있는 할머니 일러스트, 밥무라 프로필 이미지" />
+            <div>
+              <h1>밥무라</h1>
+              <div class="handle-row">
+                <span class="handle">@할미밥상쇼츠</span>
+                <button class="copy-btn" id="copyHandle" type="button">핸들 복사</button>
+              </div>
+            </div>
+          </div>
+          <p class="slogan">너네들이 무슨 돈이 있어.<br /><b>싸게 사, 싸게!</b></p>
+          <p class="hero-sub">얘야, 비싸게 사지 마라. 영상 속 <b>재료부터 요리도구, 주방식기까지</b> 할미가 <b>최저가 링크를 찾아서 여기 다 모아둘게</b>. 궁금한 거 눌러 보고, 필요한 것만 골라 담아가렴.</p>
+          <div class="cta-row">
+            <a class="cta-main" href="#videos">영상 속 재료 최저가 바로 보기 ↓</a>
+            <a class="cta-sub" href="https://www.youtube.com/@할미밥상쇼츠" target="_blank" rel="noopener">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#b5341f"/><path d="M10 8.2v7.6L16.4 12 10 8.2Z" fill="#fff8ec"/></svg>
+              유튜브 쇼츠 보러 가기
+            </a>
+          </div>
+          <div class="hero-points">
+            <span>재료 최저가</span>
+            <span>요리도구 최저가</span>
+            <span>주방식기 최저가</span>
+            <span>상비템까지 한 번에</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="col">
+        <!-- ===== per-video : real lowest-price links, first ===== -->
+        <section id="videos" aria-labelledby="videos-title">
+          <h2 id="videos-title">영상별 최저가 모음</h2>
+          <p class="lede">영상에서 본 그 재료, <b>여기서 눌러서 바로</b> 들어가세요. 댓글에 링크를 늘어놓지 않고, <b>이 모음페이지 하나</b>에 영상별로 정리해 둘게요.</p>
+          <p class="disclosure"><b>쿠팡파트너스 고지</b> · 이 페이지의 상품 링크는 쿠팡파트너스 활동의 일환으로, 링크를 통해 구매하시면 일정액의 수수료를 제공받습니다. 아래 가격은 2026년 12월 22일 확인 기준이며, 가격과 재고는 구매 시점의 쿠팡 표기가 기준이에요.</p>
+
+          <!-- 영상별 카드는 data.js 의 BABMURA.videos 에서 자동으로 그려집니다. -->
+          <div id="video-list"></div>
+          <p class="video-note" id="video-note" style="padding: 14px 4px 0;"></p>
+        </section>
+
+        <!-- ===== shop : lowest-price link collection ===== -->
+        <section id="shop" aria-labelledby="shop-title">
+          <h2 id="shop-title">재료·도구·식기 모음</h2>
+          <p class="lede">위 영상별 링크가 먼저예요. 아래는 앞으로 영상에 나올 재료와 도구를 미리 정리해 둔 목록이고, 링크가 아직 안 올라온 건 <b>준비 중</b>이라고 솔직하게 표시해요.</p>
+          <p class="disclosure"><b>쿠팡파트너스 고지</b> · 이 페이지의 상품 링크는 쿠팡파트너스 활동의 일환으로, 링크를 통해 구매하시면 일정액의 수수료를 제공받습니다. 가격과 재고는 구매 시점의 쿠팡 표기가 기준이에요.</p>
+
+          <div class="filter-bar">
+            <div class="tabs" role="group" aria-label="카테고리 고르기">
+              <button class="tab" type="button" data-filter="전체" aria-pressed="true">전체</button>
+              <button class="tab" type="button" data-filter="재료" aria-pressed="false">재료</button>
+              <button class="tab" type="button" data-filter="요리도구" aria-pressed="false">요리도구</button>
+              <button class="tab" type="button" data-filter="주방식기" aria-pressed="false">주방식기</button>
+              <button class="tab" type="button" data-filter="상비템" aria-pressed="false">상비템</button>
+            </div>
+            <div class="search-row">
+              <input class="search" id="search" type="search" placeholder="찾는 재료·도구 검색 (예: 뚝배기, 된장)" aria-label="재료와 도구 검색" />
+              <span class="count" id="count" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="grid" id="grid"></div>
+          <p class="empty" id="empty"><b>어이구, 그건 아직 없네.</b><br />검색어를 바꿔 보거나, 다른 카테고리를 눌러 봐요. 필요한 건 할미가 찾아서 채워둘게요.</p>
+          <p class="lede" style="margin-top:16px">링크가 올라오면 이 자리에서 바로 살 수 있어요. 그때까지는 <b>쇼츠에서 쓰는 법</b>부터 구경하고, 살 목록을 미리 골라 두세요.</p>
+        </section>
+
+        <!-- ===== how it works ===== -->
+        <section aria-labelledby="how-title">
+          <h2 id="how-title">이렇게 쓰면 편해요</h2>
+          <p class="lede">헤매지 말고, <b>보고 · 고르고 · 싸게 담기</b>. 그게 전부예요.</p>
+          <div class="steps">
+            <article class="step">
+              <div class="step-num">1</div>
+              <h3>쇼츠로 비법 보기</h3>
+              <p>짧은 영상으로 오늘 메뉴와 할머니 비법을 후루룩 확인해요.</p>
+            </article>
+            <article class="step">
+              <div class="step-num">2</div>
+              <h3>여기서 재료·도구 고르기</h3>
+              <p>영상 속 재료, 요리도구, 식기를 카테고리별로 한눈에 골라요.</p>
+            </article>
+            <article class="step">
+              <div class="step-num">3</div>
+              <h3>최저가 링크로 담기</h3>
+              <p>할미가 찾아둔 최저가 링크로 바로 가서, 비싸게 사지 않고 담아요.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== curiosity ===== -->
+        <section aria-labelledby="q-title">
+          <h2 id="q-title">오늘의 궁금증</h2>
+          <p class="lede">눌러 보면 비법 힌트가 살짝 열려요. <b>진짜 비법은 쇼츠 안에</b> 있어요.</p>
+          <!-- 궁금증 카드는 data.js 의 BABMURA.faqs 에서 자동으로 그려집니다. -->
+          <div class="q-list" id="q-list"></div>
+        </section>
+
+        <!-- ===== profile image ===== -->
+        <section aria-labelledby="profile-title">
+          <h2 id="profile-title">채널 프로필 이미지</h2>
+          <p class="lede">밥무라의 얼굴이에요. 작은 원으로 잘려도 <b>뚝배기 든 할머니</b>가 또렷하게 보여요.</p>
+          <div class="profile-card">
+            <div class="shot">
+              <img class="main" src="assets/halmi-profile.webp" alt="밥무라 유튜브 프로필 이미지 원본" />
+              <div class="tiny-row" aria-hidden="true">
+                <img src="assets/halmi-profile.webp" alt="" width="44" height="44" />
+                <img src="assets/halmi-profile.webp" alt="" width="30" height="30" />
+                <img src="assets/halmi-profile.webp" alt="" width="20" height="20" />
+              </div>
+            </div>
+            <div class="txt">
+              <h3>유튜브 프로필에 그대로</h3>
+              <p>원본 이미지를 내려받아 유튜브 채널 프로필 사진으로 올리면 돼요. 위의 작은 원들은 실제 프로필 크기로 보일 모습이에요.</p>
+              <a class="dl-btn" href="assets/halmi-profile.webp" download="babmura-profile.webp">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
+                프로필 이미지 받기
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          <div class="foot-name">밥무라</div>
+          <a href="https://www.youtube.com/@할미밥상쇼츠" target="_blank" rel="noopener">유튜브 @할미밥상쇼츠</a>
+          <div>할머니가 해주는 정겨운 요리비법 · 재료·요리도구·주방식기 최저가 모음</div>
+          <div>이 페이지의 상품 링크는 쿠팡파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.<br />아직 링크가 없는 항목은 준비 중으로 표시되며, 링크가 올라오는 대로 이 페이지에 채워집니다.</div>
+        </footer>
+      </div>
+    </div>
+
+    <!-- 내용(영상·상품·궁금증)은 data.js 에서 불러옵니다. -->
+    <script src="data.js"></script>
+    <script>
+      (function () {
+        var D = window.BABMURA || { site: {}, videos: [], items: [], faqs: [] };
+        var SITE = D.site || {};
+        var YOUTUBE = SITE.youtube || "https://www.youtube.com/@할미밥상쇼츠";
+        var HANDLE = SITE.handle || "@할미밥상쇼츠";
+        var VIDEOS = D.videos || [];
+        var ITEMS = D.items || [];
+        var FAQS = D.faqs || [];
+
+        function esc(s) {
+          return String(s == null ? "" : s)
+            .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+        }
+        function url(u) { return /^https?:\/\//i.test(u || "") ? u : "#"; }
+
+        /* ---------- 영상별 최저가 카드 ---------- */
+        var ORD = ["첫", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉", "열"];
+        function ordinal(n) { return n <= ORD.length ? ORD[n - 1] + " 번째" : n + "번째"; }
+
+        var videoList = document.getElementById("video-list");
+        videoList.innerHTML = VIDEOS.map(function (v, i) {
+          var buys = (v.items || []).map(function (it) {
+            var link = url(it.link);
+            var go = link === "#"
+              ? '<span class="slot"><span class="dot"></span>쿠팡 최저가 링크 준비 중</span>'
+              : '<span class="buy-go">쿠팡 최저가<br />보러 가기 →</span>';
+            var inner = '<span class="buy-initial" aria-hidden="true">' + esc(it.initial || (it.name || "").charAt(0)) + "</span>" +
+              '<span class="buy-main"><span class="buy-name">' + esc(it.name) + '</span><span class="buy-price">' +
+              (it.price ? "<b>" + esc(it.price) + "</b> · 확인 가격" : "가격 확인") + "</span></span>" + go;
+            return link === "#"
+              ? '<div class="buy">' + inner + "</div>"
+              : '<a class="buy" href="' + esc(link) + '" target="_blank" rel="noopener sponsored">' + inner + "</a>";
+          }).join("");
+
+          var kicker = v.kicker || (ordinal(i + 1) + " 영상 · 재료 " + (v.items || []).length + "개 최저가 링크");
+          var watch = v.youtube
+            ? '<a class="video-watch" href="' + esc(url(v.youtube)) + '" target="_blank" rel="noopener">▶ 이 영상 다시 보기</a>'
+            : "";
+          return '<article class="video-card"><div class="video-head">' +
+            '<span class="video-kicker">' + esc(kicker) + "</span>" +
+            "<h3>" + esc(v.title) + "</h3>" +
+            "<p>" + esc(v.desc) + "</p>" + watch + "</div>" +
+            '<div class="buy-list">' + buys + "</div></article>";
+        }).join("");
+        document.getElementById("video-note").textContent = SITE.videoNote || "";
+
+        /* ---------- 재료·도구·식기 모음 ---------- */
+        var grid = document.getElementById("grid");
+        var empty = document.getElementById("empty");
+        var count = document.getElementById("count");
+        var search = document.getElementById("search");
+        var tabs = document.querySelectorAll(".tab");
+        var filter = "전체";
+
+        function render() {
+          var q = search.value.trim();
+          var shown = ITEMS.filter(function (it) {
+            var inCat = filter === "전체" || it.cat === filter;
+            var inQ = !q || (it.name + " " + it.cat + " " + it.tip).indexOf(q) !== -1;
+            return inCat && inQ;
+          });
+          grid.innerHTML = shown.map(function (it) {
+            var slot = it.link
+              ? '<a class="slot" href="' + esc(it.link) + '" target="_blank" rel="noopener sponsored">쿠팡 최저가 보러 가기 →</a>'
+              : '<div class="slot"><span class="dot"></span>쿠팡 최저가 링크 준비 중</div>';
+            var badge = it.badge ? '<span class="item-badge">' + esc(it.badge) + "</span>" : "";
+            return '<article class="item" data-cat="' + esc(it.cat) + '">' +
+              '<div class="item-top">' + badge +
+                '<span class="item-initial" aria-hidden="true">' + esc(it.name.charAt(0)) + "</span>" +
+                '<div><span class="item-cat">' + esc(it.cat) + " · 최저가</span><h3>" + esc(it.name) + "</h3></div>" +
+              "</div>" +
+              '<div class="item-body"><p>' + esc(it.tip) + "</p>" + slot + "</div>" +
+            "</article>";
+          }).join("");
+          empty.classList.toggle("show", shown.length === 0);
+          count.textContent = shown.length + "개";
+        }
+
+        tabs.forEach(function (tab) {
+          tab.addEventListener("click", function () {
+            filter = tab.getAttribute("data-filter");
+            tabs.forEach(function (t) { t.setAttribute("aria-pressed", t === tab ? "true" : "false"); });
+            render();
+          });
+        });
+        search.addEventListener("input", render);
+        render();
+
+        /* ---------- 오늘의 궁금증 ---------- */
+        var qList = document.getElementById("q-list");
+        qList.innerHTML = FAQS.map(function (f) {
+          return '<article class="q-card">' +
+            '<button class="q-head" type="button" aria-expanded="false">' +
+              '<span class="q-num">?</span>' +
+              '<span class="q-title">' + esc(f.title) + '\n<small>' + esc(f.sub) + "</small></span>" +
+              '<span class="q-arrow" aria-hidden="true">▾</span>' +
+            "</button>" +
+            '<div class="q-body"><p>' + (f.body || "") + "</p>" +
+              '<a class="q-link" href="' + esc(url(f.link || YOUTUBE)) + '" target="_blank" rel="noopener">쇼츠에서 비법 확인하기 →</a>' +
+            "</div></article>";
+        }).join("");
+
+        var cards = document.querySelectorAll(".q-card");
+        cards.forEach(function (card) {
+          var head = card.querySelector(".q-head");
+          head.addEventListener("click", function () {
+            var willOpen = !card.classList.contains("open");
+            cards.forEach(function (c) {
+              c.classList.remove("open");
+              c.querySelector(".q-head").setAttribute("aria-expanded", "false");
+            });
+            if (willOpen) {
+              card.classList.add("open");
+              head.setAttribute("aria-expanded", "true");
+            }
+          });
+        });
+
+        /* ---------- 핸들 복사 ---------- */
+        var copyBtn = document.getElementById("copyHandle");
+        copyBtn.addEventListener("click", function () {
+          var done = function () {
+            copyBtn.textContent = "복사됐어요";
+            setTimeout(function () { copyBtn.textContent = "핸들 복사"; }, 1800);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(HANDLE).then(done, done);
+          } else {
+            done();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
