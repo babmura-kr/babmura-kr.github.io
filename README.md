@@ -58,5 +58,5 @@
 ## 배포
 
 - `main` 브랜치에 커밋/업로드되면 GitHub Pages가 자동으로 다시 올린다(보통 1~2분).
-- GitHub 계정: `babmura-kr` (가입 이메일 `gjwnsgus0907@gmail.com`, 비밀번호는 Pickle 볼트 `github.com` 에 저장)
+- GitHub 계정: `babmura-kr`
 - 배포 설정: Settings → Pages → Source: Deploy from a branch → `main` / `(root)`
