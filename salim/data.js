@@ -22,8 +22,8 @@ window.SALIM = {
   /* 사이트 공통 */
   site: {
     brand: "햄찌의 자취방 · WildFrame Studio",
-    handle: "@wildframe_studio_kr",
-    youtube: "https://www.youtube.com/@wildframe_studio_kr",
+    handle: "@hamzzi_living",
+    youtube: "https://www.youtube.com/@hamzzi_living",
     updated: "2026-12-22",
     videoNote: "새 영상이 올라오면 이 아래에 영상별로 한 칸씩 늘리고, 그 영상에 소개된 꿀템 최저가 링크를 바로 걸어 둘게요."
   },
@@ -40,7 +40,17 @@ window.SALIM = {
       ]
     }
   */
-  videos: [],
+  videos: [
+    {
+      title: "1번 · 화장실 타일 틈새 곰팡이, 햄찌가 쓱쓱 닦았어요",
+      desc: "타일 틈새 청소솔로 쓱쓱 닦는 햄찌 1편이에요.",
+      youtube: "https://youtube.com/shorts/yJDI2VMx2l4",
+      kicker: "1번",
+      items: [
+        { initial: "솔", name: "모나코올리브 V컷팅 틈새 청소솔 화이트 2개", price: "4,900원", link: "https://link.coupang.com/a/jGPzeeFUho" }
+      ]
+    }
+  ],
 
   /* ---------- 자취·살림 꿀템 모음 (24개) ---------- */
   items: [
