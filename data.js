@@ -6,6 +6,75 @@ window.BABMURA = {
   },
   "videos": [
     {
+      "no": 3,
+      "title": "된장찌개",
+      "desc": "된장부터 볶아야 구수하지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
+      "youtube": "https://www.youtube.com/shorts/1NXk0dM2iKg",
+      "kicker": "3번 영상 · 재료 10개 최저가 링크",
+      "items": [
+        {
+          "emoji": "🫘",
+          "name": "순창궁 재래식 된장 170g",
+          "price": "1,920원",
+          "link": "https://link.coupang.com/a/jHTwwLXNEy"
+        },
+        {
+          "emoji": "🤍",
+          "name": "맑은물에 촌두부 찌개용 300g",
+          "price": "1,090원",
+          "link": "https://link.coupang.com/a/jHTy40cp6j"
+        },
+        {
+          "emoji": "🥒",
+          "name": "인큐 애호박 250g 1개입",
+          "price": "2,300원",
+          "link": "https://link.coupang.com/a/jHTEkkc4OG"
+        },
+        {
+          "emoji": "🥔",
+          "name": "한입 감자 500g",
+          "price": "1,250원",
+          "link": "https://link.coupang.com/a/jHTH6yi8bs"
+        },
+        {
+          "emoji": "🧅",
+          "name": "국내산 양파 300g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jHTKJEjoHs"
+        },
+        {
+          "emoji": "🌶️",
+          "name": "국내산 청양고추 60g",
+          "price": "1,280원",
+          "link": "https://link.coupang.com/a/jHTOHPHKsS"
+        },
+        {
+          "emoji": "🌿",
+          "name": "손질 대파 80g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jFYnub0f4S"
+        },
+        {
+          "emoji": "🧄",
+          "name": "다진 마늘 큐브 냉동 150g",
+          "price": "3,200원",
+          "link": "https://link.coupang.com/a/jFYl10ZjPM"
+        },
+        {
+          "emoji": "🌶️",
+          "name": "햇님마을 국산 고춧가루 보통매운맛 50g",
+          "price": "4,980원",
+          "link": "https://link.coupang.com/a/jFYfhUHwbY"
+        },
+        {
+          "emoji": "🍲",
+          "name": "해피정 진뚝배기 해장기A 3호 13.5cm",
+          "price": "4,100원",
+          "link": "https://link.coupang.com/a/jFYom9pag0"
+        }
+      ]
+    },
+    {
       "no": 2,
       "title": "동지 팥죽",
       "desc": "동지엔 팥죽 한 그릇이지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
