@@ -6,6 +6,69 @@ window.BABMURA = {
   },
   "videos": [
     {
+      "no": 4,
+      "title": "떡볶이",
+      "desc": "고추장부터 볶아야 떡이 안 불지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
+      "youtube": "https://www.youtube.com/shorts/6uzEB_Y4T2E",
+      "kicker": "4번 영상 · 재료 9개 최저가 링크",
+      "items": [
+        {
+          "emoji": "🍡",
+          "name": "미정당 참쌀떡볶이떡 360g",
+          "price": "2,130원",
+          "link": "https://link.coupang.com/a/jJAsopT700"
+        },
+        {
+          "emoji": "🍢",
+          "name": "풀무원 부산어묵 4장 180g",
+          "price": "1,180원",
+          "link": "https://link.coupang.com/a/jJAuLfGXcq"
+        },
+        {
+          "emoji": "🌿",
+          "name": "손질 대파 80g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jFYnub0f4S"
+        },
+        {
+          "emoji": "🧅",
+          "name": "국내산 양파 300g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jHTKJEjoHs"
+        },
+        {
+          "emoji": "🌶️",
+          "name": "순창궁 태양초 골드 고추장 170g",
+          "price": "1,620원",
+          "link": "https://link.coupang.com/a/jJAxf3paTc"
+        },
+        {
+          "emoji": "🌶️",
+          "name": "햇님마을 국산 고춧가루 보통매운맛 50g",
+          "price": "4,980원",
+          "link": "https://link.coupang.com/a/jFYfhUHwbY"
+        },
+        {
+          "emoji": "🍬",
+          "name": "백설 설탕 1kg",
+          "price": "2,300원",
+          "link": "https://link.coupang.com/a/jFoefuVEAu"
+        },
+        {
+          "emoji": "🍯",
+          "name": "백설 요리 올리고당 700g",
+          "price": "2,480원",
+          "link": "https://link.coupang.com/a/jJAAOvt39M"
+        },
+        {
+          "emoji": "🧄",
+          "name": "다진 마늘 큐브 냉동 150g",
+          "price": "3,200원",
+          "link": "https://link.coupang.com/a/jFYl10ZjPM"
+        }
+      ]
+    },
+    {
       "no": 3,
       "title": "된장찌개",
       "desc": "된장부터 볶아야 구수하지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
