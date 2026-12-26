@@ -6,6 +6,114 @@ window.BABMURA = {
   },
   "videos": [
     {
+      "no": 6,
+      "title": "소고기 무국",
+      "desc": "무부터 볶아야 국물이 깊어지지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
+      "youtube": "https://www.youtube.com/shorts/pcD22rSIYv0",
+      "kicker": "6번 영상 · 재료 7개 최저가 링크",
+      "items": [
+        {
+          "emoji": "🥩",
+          "name": "호주산 소고기 국거리용 300g 냉장",
+          "price": "9,800원",
+          "link": "https://link.coupang.com/a/jMSif5WPTg"
+        },
+        {
+          "emoji": "🤍",
+          "name": "곰곰 국내산 세척 무 1개입",
+          "price": "2,090원",
+          "link": "https://link.coupang.com/a/jMSjtOSbim"
+        },
+        {
+          "emoji": "🌿",
+          "name": "손질 대파 80g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jFYnub0f4S"
+        },
+        {
+          "emoji": "🧄",
+          "name": "다진 마늘 큐브 냉동 150g",
+          "price": "3,200원",
+          "link": "https://link.coupang.com/a/jFYl10ZjPM"
+        },
+        {
+          "emoji": "🍶",
+          "name": "신앙촌 양조 깔끔한 국간장 120ml",
+          "price": "2,960원",
+          "link": "https://link.coupang.com/a/jMSlcnsL4C"
+        },
+        {
+          "emoji": "🫒",
+          "name": "백설 진한 참기름 50ml",
+          "price": "2,630원",
+          "link": "https://link.coupang.com/a/f7zJ1U"
+        },
+        {
+          "emoji": "🧂",
+          "name": "해표 꽃소금 1kg",
+          "price": "2,100원",
+          "link": "https://link.coupang.com/a/jLcA7wHo28"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "크리스마스 닭 한 마리",
+      "desc": "닭은 찬물에 넣고 시작해야 잡내가 싹 빠지지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
+      "youtube": "https://www.youtube.com/shorts/Ec_K4LWAxT8",
+      "kicker": "5번 영상 · 재료 8개 최저가 링크",
+      "items": [
+        {
+          "emoji": "🍗",
+          "name": "치킨테이블 통닭 15호 1500g 냉장",
+          "price": "6,000원",
+          "link": "https://link.coupang.com/a/jLctX9RtkX"
+        },
+        {
+          "emoji": "🥔",
+          "name": "한입 감자 500g",
+          "price": "1,250원",
+          "link": "https://link.coupang.com/a/jHTH6yi8bs"
+        },
+        {
+          "emoji": "🧅",
+          "name": "국내산 양파 300g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jHTKJEjoHs"
+        },
+        {
+          "emoji": "🧄",
+          "name": "국내산 깐마늘 80g",
+          "price": "1,130원",
+          "link": "https://link.coupang.com/a/jLcx1izyGi"
+        },
+        {
+          "emoji": "🌿",
+          "name": "손질 대파 80g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jFYnub0f4S"
+        },
+        {
+          "emoji": "🧂",
+          "name": "해표 꽃소금 1kg",
+          "price": "2,100원",
+          "link": "https://link.coupang.com/a/jLcA7wHo28"
+        },
+        {
+          "emoji": "🌶️",
+          "name": "오뚜기 순후추 20g",
+          "price": "2,250원",
+          "link": "https://link.coupang.com/a/jLcEfECMoK"
+        },
+        {
+          "emoji": "🫚",
+          "name": "국내산 흙생강 100g (선택)",
+          "price": "1,380원",
+          "link": "https://link.coupang.com/a/jLcHr9UF52"
+        }
+      ]
+    },
+    {
       "no": 4,
       "title": "떡볶이",
       "desc": "고추장부터 볶아야 떡이 안 불지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
