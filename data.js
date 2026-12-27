@@ -6,6 +6,51 @@ window.BABMURA = {
   },
   "videos": [
     {
+      "no": 7,
+      "title": "푸딩 계란찜",
+      "desc": "계란 1에 물 1.5, 체에 걸러 약불에 뜸 들이면 푸딩처럼 출렁이지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
+      "youtube": "https://www.youtube.com/shorts/oAYI_59_aAI",
+      "kicker": "7번 영상 · 재료 6개 최저가 링크",
+      "items": [
+        {
+          "emoji": "🥚",
+          "name": "자연애찬 1+등급 무항생제 자연애란 L(대란) 10구",
+          "price": "4,490원",
+          "link": "https://link.coupang.com/a/jOwvWtgXTw"
+        },
+        {
+          "emoji": "🦐",
+          "name": "한숟갈 새우젓 200g",
+          "price": "6,080원",
+          "link": "https://link.coupang.com/a/jOwxcRScYm"
+        },
+        {
+          "emoji": "🐟",
+          "name": "청정원 참치액 500g (새우젓 대신)",
+          "price": "7,500원",
+          "link": "https://link.coupang.com/a/jFocZPM10u"
+        },
+        {
+          "emoji": "🫒",
+          "name": "백설 진한 참기름 50ml",
+          "price": "2,630원",
+          "link": "https://link.coupang.com/a/f7zJ1U"
+        },
+        {
+          "emoji": "🌿",
+          "name": "손질 대파 80g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jFYnub0f4S"
+        },
+        {
+          "emoji": "🍲",
+          "name": "해피정 진뚝배기 해장기A 3호 13.5cm",
+          "price": "4,100원",
+          "link": "https://link.coupang.com/a/jFYom9pag0"
+        }
+      ]
+    },
+    {
       "no": 6,
       "title": "소고기 무국",
       "desc": "무부터 볶아야 국물이 깊어지지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
