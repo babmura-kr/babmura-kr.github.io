@@ -6,6 +6,80 @@ window.BABMURA = {
   },
   "videos": [
     {
+      "no": 8,
+      "title": "제육볶음",
+      "desc": "설탕부터 버무려야 물이 안 생기고 불향이 살지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
+      "youtube": "https://www.youtube.com/shorts/m4tEQiC9R2A",
+      "kicker": "8번 영상 · 재료 11개 최저가 링크",
+      "items": [
+        {
+          "emoji": "🥩",
+          "name": "돼지고기 앞다리살 (제육볶음용)",
+          "price": "링크 준비 중"
+        },
+        {
+          "emoji": "🍬",
+          "name": "백설 설탕 1kg",
+          "price": "2,300원",
+          "link": "https://link.coupang.com/a/jFoefuVEAu"
+        },
+        {
+          "emoji": "🌶️",
+          "name": "순창궁 태양초 골드 고추장 170g",
+          "price": "1,620원",
+          "link": "https://link.coupang.com/a/jJAxf3paTc"
+        },
+        {
+          "emoji": "🌶️",
+          "name": "햇님마을 국산 고춧가루 보통매운맛 50g",
+          "price": "4,980원",
+          "link": "https://link.coupang.com/a/jFYfhUHwbY"
+        },
+        {
+          "emoji": "🍶",
+          "name": "햇살담은 두번 달여 더 진한 진간장 200ml",
+          "price": "1,960원",
+          "link": "https://link.coupang.com/a/jFYhkBkRAO"
+        },
+        {
+          "emoji": "🧄",
+          "name": "다진 마늘 큐브 냉동 150g",
+          "price": "3,200원",
+          "link": "https://link.coupang.com/a/jFYl10ZjPM"
+        },
+        {
+          "emoji": "🌿",
+          "name": "손질 대파 80g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jFYnub0f4S"
+        },
+        {
+          "emoji": "🧅",
+          "name": "국내산 양파 300g",
+          "price": "990원",
+          "link": "https://link.coupang.com/a/jHTKJEjoHs"
+        },
+        {
+          "emoji": "🌶️",
+          "name": "국내산 청양고추 60g",
+          "price": "1,280원",
+          "link": "https://link.coupang.com/a/jHTOHPHKsS"
+        },
+        {
+          "emoji": "🫒",
+          "name": "백설 진한 참기름 50ml",
+          "price": "2,630원",
+          "link": "https://link.coupang.com/a/f7zJ1U"
+        },
+        {
+          "emoji": "🧂",
+          "name": "오뚜기 순후추 20g",
+          "price": "2,250원",
+          "link": "https://link.coupang.com/a/jLcEfECMoK"
+        }
+      ]
+    },
+    {
       "no": 7,
       "title": "푸딩 계란찜",
       "desc": "계란 1에 물 1.5, 체에 걸러 약불에 뜸 들이면 푸딩처럼 출렁이지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
