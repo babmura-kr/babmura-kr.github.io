@@ -10,12 +10,13 @@ window.BABMURA = {
       "title": "제육볶음",
       "desc": "설탕부터 버무려야 물이 안 생기고 불향이 살지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
       "youtube": "https://www.youtube.com/shorts/m4tEQiC9R2A",
-      "kicker": "8번 영상 · 재료 11개 최저가 링크",
+      "kicker": "8번 영상 · 재료 13개 최저가 링크",
       "items": [
         {
           "emoji": "🥩",
-          "name": "돼지고기 앞다리살 (제육볶음용)",
-          "price": "링크 준비 중"
+          "name": "하이포크 무항생제 인증 한돈 앞다리 제육용 300g",
+          "price": "7,210원",
+          "link": "https://link.coupang.com/a/jQdevI2z24"
         },
         {
           "emoji": "🍬",
@@ -76,6 +77,18 @@ window.BABMURA = {
           "name": "오뚜기 순후추 20g",
           "price": "2,250원",
           "link": "https://link.coupang.com/a/jLcEfECMoK"
+        },
+        {
+          "emoji": "🍶",
+          "name": "청정원 우리쌀 요리주 맛술 410ml",
+          "price": "2,380원",
+          "link": "https://link.coupang.com/a/jQdkIoIzy8"
+        },
+        {
+          "emoji": "🌰",
+          "name": "엉클탁 통에담은 볶은 통 참깨 150g",
+          "price": "3,190원",
+          "link": "https://link.coupang.com/a/jQdpNEJKIm"
         }
       ]
     },
