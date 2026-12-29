@@ -6,6 +6,81 @@ window.BABMURA = {
   },
   "videos": [
     {
+      "no": 9,
+      "title": "김치볶음밥",
+      "desc": "밥보다 김치 먼저 볶아야 분식집 맛이 나지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
+      "youtube": "https://www.youtube.com/shorts/sNKyceC5MSM",
+      "kicker": "9번 영상 · 재료 11개 최저가 링크",
+      "items": [
+            {
+                  "emoji": "🥬",
+                  "name": "한국농협김치 묵은지 400g",
+                  "price": "5,480원",
+                  "link": "https://link.coupang.com/a/jRQtmBDL3s"
+            },
+            {
+                  "emoji": "🍚",
+                  "name": "한음미가 2026년산 햅쌀 우리쌀 백미 상등급 1kg",
+                  "price": "4,580원",
+                  "link": "https://link.coupang.com/a/jRQDUtifAW"
+            },
+            {
+                  "emoji": "🥚",
+                  "name": "자연애찬 1+등급 무항생제 자연애란 L(대란) 10구",
+                  "price": "4,490원",
+                  "link": "https://link.coupang.com/a/jOwvWtgXTw"
+            },
+            {
+                  "emoji": "🍶",
+                  "name": "햇살담은 두번 달여 더 진한 진간장 200ml",
+                  "price": "1,960원",
+                  "link": "https://link.coupang.com/a/jFYhkBkRAO"
+            },
+            {
+                  "emoji": "🍬",
+                  "name": "백설 설탕 1kg",
+                  "price": "2,300원",
+                  "link": "https://link.coupang.com/a/jFoefuVEAu"
+            },
+            {
+                  "emoji": "🫗",
+                  "name": "해표 카놀라유 500ml",
+                  "price": "2,480원",
+                  "link": "https://link.coupang.com/a/jFYkYkpEHI"
+            },
+            {
+                  "emoji": "🌿",
+                  "name": "해농 바삭한 조미 김가루 70g 2개",
+                  "price": "6,660원",
+                  "link": "https://link.coupang.com/a/jRQood61iC"
+            },
+            {
+                  "emoji": "🫒",
+                  "name": "백설 진한 참기름 50ml",
+                  "price": "2,630원",
+                  "link": "https://link.coupang.com/a/f7zJ1U"
+            },
+            {
+                  "emoji": "🌿",
+                  "name": "손질 대파 80g",
+                  "price": "990원",
+                  "link": "https://link.coupang.com/a/jFYnub0f4S"
+            },
+            {
+                  "emoji": "🌰",
+                  "name": "엉클탁 통에담은 볶은 통 참깨 150g",
+                  "price": "3,190원",
+                  "link": "https://link.coupang.com/a/jQdpNEJKIm"
+            },
+            {
+                  "emoji": "🍳",
+                  "name": "지구알미늄 업소용 마블코팅 프라이팬 18cm",
+                  "price": "5,800원",
+                  "link": "https://link.coupang.com/a/jFYqsJU2to"
+            }
+      ]
+},
+    {
       "no": 8,
       "title": "제육볶음",
       "desc": "설탕부터 버무려야 물이 안 생기고 불향이 살지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
