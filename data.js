@@ -9,7 +9,7 @@ window.BABMURA = {
       "no": 9,
       "title": "김치볶음밥",
       "desc": "밥보다 김치 먼저 볶아야 분식집 맛이 나지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
-      "youtube": "https://www.youtube.com/shorts/sNKyceC5MSM",
+      "youtube": "https://www.youtube.com/shorts/LF87BQAhsWU",
       "kicker": "9번 영상 · 재료 11개 최저가 링크",
       "items": [
             {
