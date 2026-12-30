@@ -6,6 +6,51 @@ window.BABMURA = {
   },
   "videos": [
     {
+          "no": 10,
+          "title": "소고기 미역국",
+          "desc": "미역은 참기름에 달달 볶아야 국물이 뽀얘지지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
+          "youtube": "https://www.youtube.com/shorts/Ql1rqRoMt_g",
+          "kicker": "10번 영상 · 재료 6개 최저가 링크",
+          "items": [
+                {
+                      "emoji": "🌿",
+                      "name": "주일 완도 명품 자른미역 100g",
+                      "price": "3,780원",
+                      "link": "https://link.coupang.com/a/jTu4fITKMK"
+                },
+                {
+                      "emoji": "🥩",
+                      "name": "호주산 소고기 국거리용 300g 냉장",
+                      "price": "9,800원",
+                      "link": "https://link.coupang.com/a/jMSif5WPTg"
+                },
+                {
+                      "emoji": "🫒",
+                      "name": "백설 진한 참기름 50ml",
+                      "price": "2,630원",
+                      "link": "https://link.coupang.com/a/f7zJ1U"
+                },
+                {
+                      "emoji": "🧄",
+                      "name": "다진 마늘 큐브 냉동 150g",
+                      "price": "3,200원",
+                      "link": "https://link.coupang.com/a/jFYl10ZjPM"
+                },
+                {
+                      "emoji": "🍶",
+                      "name": "신앙촌 양조 깔끔한 국간장 120ml",
+                      "price": "2,960원",
+                      "link": "https://link.coupang.com/a/jMSlcnsL4C"
+                },
+                {
+                      "emoji": "🧂",
+                      "name": "해표 꽃소금 1kg",
+                      "price": "2,100원",
+                      "link": "https://link.coupang.com/a/jLcA7wHo28"
+                }
+          ]
+    },
+    {
       "no": 9,
       "title": "김치볶음밥",
       "desc": "밥보다 김치 먼저 볶아야 분식집 맛이 나지. 재료는 할미가 찾아둔 최저가로 담아가렴.",
