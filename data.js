@@ -4,7 +4,8 @@ window.BABMURA = {
     "youtube": "https://www.youtube.com/@할미밥상쇼츠",
     "videoNote": "검색창에 영상 번호를 치면 그 영상 재료가 바로 펼쳐져요."
   },
-  "videos": [
+  "videos": [{"no":11,"title":"순두부찌개","desc":"약불에 고춧가루 파기름부터 내야 식당 맛이 나지. 재료는 할미가 찾아둔 최저가로 담아가렴.","youtube":"https://www.youtube.com/shorts/cV_Cre3c6Vk","kicker":"11번 영상 · 재료 9개 최저가 링크","items":[{"emoji":"🍲","name":"맑은물에 맑은콩 순두부 400g 2개","price":"1,710원","link":"https://link.coupang.com/a/jVaB0k5nxI"},{"emoji":"🥩","name":"곰곰 한돈 뒷다리 다짐육 600g","price":"7,070원","link":"https://link.coupang.com/a/jVaHibdpNA"},{"emoji":"🌶️","name":"청정원 고춧가루 200g","price":"9,980원","link":"https://link.coupang.com/a/jLc2v0H3sS"},{"emoji":"🌿","name":"손질 대파 80g","price":"990원","link":"https://link.coupang.com/a/jFYnub0f4S"},{"emoji":"🧄","name":"다진 마늘 큐브 냉동 150g","price":"3,200원","link":"https://link.coupang.com/a/jFYl10ZjPM"},{"emoji":"🥣","name":"신앙촌 양조 국간장 120ml","price":"2,960원","link":"https://link.coupang.com/a/jMSlcnsL4C"},{"emoji":"🥚","name":"곰곰 신선한 대란 15구","price":"5,990원","link":"https://link.coupang.com/a/jVaMQvbK5A"},{"emoji":"🦐","name":"새우젓","price":"준비 중","link":""},{"emoji":"🍯","name":"뚝배기","price":"준비 중","link":""}]},
+    
     {
           "no": 10,
           "title": "소고기 미역국",
